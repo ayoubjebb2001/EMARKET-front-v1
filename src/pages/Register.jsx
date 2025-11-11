@@ -30,7 +30,7 @@ export function Register() {
       const userData = { fullname, email, password };
       const response = await authService.register(userData);
       if (response?.data?.success) {
-        toast.success(response.data.success + " Please log in.");
+        toast.success(response.data.message + " Please log in.");
         navigate('/login');
         return;
       }
