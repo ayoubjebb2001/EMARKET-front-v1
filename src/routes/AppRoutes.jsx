@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import { Register } from "@/pages/Register";
 import { Login } from "@/pages/Login";
 import { Products } from "@/pages/Products";
+import { Profile } from "@/pages/Profile";
 import Layout from "@/components/Layout";
 
 export default function AppRoutes() {
@@ -11,8 +12,8 @@ export default function AppRoutes() {
                 <Route path="/" element={<Products />} />
                 <Route path="/login" element={<Login />} />
                 <Route path="/register" element={<Register />} />
+                <Route path="/profile" element={<Profile />} />
             </Route>
-            <Route path="/profile" element={<Profile />} />
         </Routes>
     );
 }
