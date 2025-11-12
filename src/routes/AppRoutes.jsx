@@ -1,16 +1,18 @@
 import { Routes, Route } from "react-router-dom";
 import { Register } from "@/pages/Register";
 import { Login } from "@/pages/Login";
+import { Products } from "@/pages/Products";
 import Layout from "@/components/Layout";
 
 export default function AppRoutes() {
     return (
         <Routes>
             <Route path="/" element={<Layout />}>
-                <Route path="/products" element={<div>Products Page</div>} />
+                <Route path="/" element={<Products />} />
                 <Route path="/login" element={<Login />} />
                 <Route path="/register" element={<Register />} />
             </Route>
+            <Route path="/profile" element={<Profile />} />
         </Routes>
     );
 }

@@ -24,12 +24,13 @@ export function Login() {
         if (response?.data?.success) {
             const userData = {
                 id: response.data.data.user.id,
+                fullname: response.data.data.user.fullname,
                 email: response.data.data.user.email,
                 role: response.data.data.user.role,
             };
             setAuth(response.data.data.jwt, userData);
             toast.success("Login successful!");
-            navigate('/products');
+            navigate('/');
             return;
         }
         toast.error(response?.data?.message || "Login failed.");
