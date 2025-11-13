@@ -38,7 +38,7 @@ export function Products() {
         {products.map((product) => (
           <Card 
             key={product._id}
-            className="overflow-hidden group cursor-pointer transition-all hover:shadow-lg"
+            className="overflow-hidden py-0 group cursor-pointer transition-all hover:shadow-lg"
             onClick={() => handleClick(product._id)}
           >
             <div className="aspect-square overflow-hidden bg-gray-100">
